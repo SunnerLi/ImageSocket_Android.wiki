@@ -38,7 +38,11 @@ Notice! This function should be the first function that is called, or the backwa
 </br>   
 </br>   
 
-* `imageSocket.getSocket(10)`
-* `imageSocket.connect()`
-* `imageSocket.send(getImage())`
-* `imageSocket.close()`
+* `imageSocket.getSocket(10)`       
+</br>   
+As usual TCP socket, the exception would occure if the socket is failed to connect. This function would connect again for several times. The input is the number of re-connection while it connect fail. If the connection is built at first time, it won't break and connect again.
+    
+    
+* `imageSocket.connect()`       
+* `imageSocket.send(getImage())`       
+* `imageSocket.close()`       
