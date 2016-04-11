@@ -12,6 +12,8 @@ But It's not easy to transfer the image with a few code. On the Android platform
 TCP & UDP two WiFi method to pass information. This project build a basic API that the developer
 can transfer the image in a easy way!
 
+- [Get Start](https://github.com/SunnerLi/ImageSocket_Android/wiki/Get-Start)
+
 The following page introduce the two mode transfer:
 - [TCP](https://github.com/SunnerLi/ImageSocket_Android/wiki/TCP)
 - [UDP](https://github.com/SunnerLi/ImageSocket_Android/wiki/UDP)
