@@ -5,7 +5,7 @@ In TCP mode, it would create one socket to transfer.
 Usage
 ---------------------
 The following is the creation of socket. It is just like the usual socket create process.
-The first input is the **host address of PC**, and the second input is the **local port** (phone port).
+The first input is the **host address of PC**, and the second input is the `**local port** (phone port)`.
 ```java
     String oppositeHost = "192.168.0.100";
     ImageSocket imageSocket = new ImageSocket(oppositeHost, 12345);
@@ -45,5 +45,10 @@ As usual TCP socket, the exception would occure if the socket is failed to conne
 </br>   
     
 * `imageSocket.connect()`       
+</br>   
+After calling this function, the image socket would try to connect to PC. The `getSocket` function had called connect function in the detail, so you can connect to server without calling this function if you call getSocket first.    
+</br>   
+</br>   
+    
 * `imageSocket.send(getImage())`       
 * `imageSocket.close()`       
