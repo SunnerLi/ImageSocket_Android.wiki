@@ -11,4 +11,4 @@ can transfer the image in a easy way!
 
 The following page introduce the two mode transfer:
 - [TCP](https://github.com/SunnerLi/ImageSocket_Android/wiki/TCP)
-- [UDP](https://github.com/rey5137/Material/wiki/Progress)
+- [UDP](https://github.com/SunnerLi/ImageSocket_Android/wiki/UDP)
