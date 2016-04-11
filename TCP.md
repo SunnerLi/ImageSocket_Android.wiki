@@ -10,3 +10,20 @@ The first input is the **host address of PC**, and the second input is the **loc
     String oppositeHost = "192.168.0.100";
     ImageSocket imageSocket = new ImageSocket(oppositeHost, 12345);
 ```
+Other function to send image:
+```java
+    try {
+        imageSocket.setProtocol(ImageSocket.TCP)
+            .getSocket(10)
+            .connect();
+
+        imageSocket.getInputStream();
+        imageSocket.send(getImage());            // You should define getImage() function by yourself
+
+        imageSocket.close();
+    } catch (IOException e) {
+        e.printStackTrace();
+    } catch (InterruptedException e) {
+        e.printStackTrace();
+    }
+```
