@@ -50,9 +50,24 @@ After calling this function, the image socket would try to connect to PC. The `g
 </br>   
 </br>   
     
-* `imageSocket.send(getImage())`       
+* `imageSocket.getInputStream()`       
+</br>   
+As the usual TCP socket process, you should get the outputStream to transfer the data. So does this plugin.
+</br>   
+</br>   
+    
+* `imageSocket.send(getImage())`      
+</br>    
 This function would send the image, and the usage is the same as the usual socket. The input of this function is bitmap object only. To simplify the implementation, this project didn't support OpenCV Mat image now. You should implement `getImage()` function by yourself that this project didn't provide the function to create the bitmap object.    
 </br>   
 </br>   
     
 * `imageSocket.close()`       
+</br>    
+Close the socket after transferring the image.
+</br>   
+</br>   
+    
+
+Implementation Rule
+------------------------
