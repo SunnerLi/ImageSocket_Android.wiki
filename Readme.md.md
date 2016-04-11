@@ -53,6 +53,8 @@ repositories {
 }
 ```
 Notice: This plugin just support appcompat-v7:23.2.1+ edition.  
+    </br>    
+    </br>    
 
 Usage Detail
 ---------------------
