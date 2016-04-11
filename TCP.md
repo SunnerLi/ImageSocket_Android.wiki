@@ -78,3 +78,11 @@ Close the socket after transferring the image.
      
 Implementation Rule
 ------------------------
+1. The socket can just use one time. After you close the socket, you should create the socket again. If you reuse the socket, the error message would occure. The create way just show follow:
+```java
+    ImageSocket imageSocket = new ImageSocket(oppositeHost, 12345);    // Fist time to create socket
+    ....
+    (Some Implementation)
+    ....
+    imageSocket = new ImageSocket(oppositeHost, 12345);    // create socket again
+```
