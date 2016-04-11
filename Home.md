@@ -15,4 +15,4 @@ The following page introduce the two mode transfer:
 
 
 The implementation rule is very important !!!
-- [TCP](https://github.com/SunnerLi/ImageSocket_Android/wiki/TCP)
+- [Implementation Rule](https://github.com/SunnerLi/ImageSocket_Android/wiki/Implementation-Rule)
