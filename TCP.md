@@ -88,5 +88,5 @@ Implementation Rule
 ```    
 * After it transfer the image, you should close the socket finally as usual socket implementation.    
 </br>   
-* If you use TCP socket, the input of `getSocket` can just be integer. alternative function using would get error too !!!    
+* If you use TCP socket, the input of `getSocket` can just be integer. **alternative function using would get error too !!!**    
 </br>   
