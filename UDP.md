@@ -48,3 +48,24 @@ If the udp socket got interruption, it might not release the port number. After 
 </br>   
 </br>   
      
+* `imageSocket.setOppoPort(12345)`       
+</br>   
+In this plugin, the implementation of datagram packet is simplify into the detail. But you should give the port number of destination of udp transferring. You should use this function to assign the port number of PC. 
+</br>   
+</br>   
+</br>   
+     
+* `imageSocket.send(getImage())`      
+</br>    
+This function would send the image, and the usage is the same as the usual socket. The input of this function is **bitmap object** only. To simplify the implementation, this project didn't support OpenCV Mat image now. You should implement `getImage()` function by yourself that this project didn't provide the function to create the bitmap object.    
+</br>   
+</br>   
+</br>   
+     
+* `imageSocket.close()`       
+</br>    
+Close the socket after transferring the image. In detail, it would close the whole five datagram socket.
+</br>   
+</br>   
+</br>   
+     
