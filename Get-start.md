@@ -1,0 +1,61 @@
+Get start
+=====================
+To get start, you should revise build.gradle file of app.    
+    
+Add Gradle dependency:
+
+```gradle
+dependencies {
+    compile 'com.android.support:appcompat-v7:23.2.1'
+    compile 'com.sunner.imagesocket:imagesocket:0.0.1'
+}
+```
+Add maven repository:
+```gradle
+repositories {
+    jcenter()
+    maven{
+        url 'https://dl.bintray.com/a6214123/maven'
+    }
+}
+```
+Notice: This plugin just support appcompat-v7:23.2.1+ edition.  
+So the whole build.gradle would be shown in below: 
+```gradle
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 23
+    buildToolsVersion "23.0.0"
+
+    defaultConfig {
+        applicationId "com.example.sunner.sendimage"    // You should revise as your application Id
+        minSdkVersion 15
+        targetSdkVersion 23
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+repositories {
+    jcenter()
+    maven{
+        url 'https://dl.bintray.com/a6214123/maven'
+    }
+}
+
+dependencies {
+    compile fileTree(dir: 'libs', include: ['*.jar'])
+    testCompile 'junit:junit:4.12'
+    compile 'com.android.support:appcompat-v7:23.2.1'    // Notice the version
+    compile 'com.android.support:design:23.2.0'
+    compile 'com.sunner.imagesocket:imagesocket:0.0.1'
+}
+```
+
