@@ -8,3 +8,7 @@ This project provide a new class `ImageSocket`. As the usual, you can easily tra
 But It's not easy to transfer the image with a few code. On the Android platform, Google provide 
 TCP & UDP two WiFi method to pass information. This project build a basic API that the developer
 can transfer the image in a easy way!
+
+The following page introduce the two mode transfer:
+- [TCP](https://github.com/rey5137/Material/wiki/Progress)
+- [UDP](https://github.com/rey5137/Material/wiki/Progress)
