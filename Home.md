@@ -10,5 +10,5 @@ TCP & UDP two WiFi method to pass information. This project build a basic API th
 can transfer the image in a easy way!
 
 The following page introduce the two mode transfer:
-- [TCP](https://github.com/rey5137/Material/wiki/Progress)
+- [TCP](https://github.com/SunnerLi/ImageSocket_Android/wiki/TCP)
 - [UDP](https://github.com/rey5137/Material/wiki/Progress)
