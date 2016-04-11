@@ -1,7 +1,7 @@
 Android ImageSocket Plugin
 =====================
 [![Packagist](https://img.shields.io/packagist/l/doctrine/orm.svg?maxAge=2592000)]()</br>   
-![](https://github.com/SunnerLi/ImageSocket_Android/blob/master/Image/Develope-0.0.1-brightgreen.svg)
+![](https://img.shields.io/badge/1-2-3.svg)
 <img src="https://raw.githubusercontent.com/SunnerLi/ImageSocket_Android/master/Image/Develope-0.0.1-brightgreen.svg">
 
 The Android plugin that can used to send the image rapidly.
