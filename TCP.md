@@ -31,9 +31,9 @@ Other function to send image:
     }
 ```
 The following explain the usage of these function:
-* `imageSocket.setProtocol(ImageSocket.TCP)`  
-</p></p>This function would set the protocol of the socket. Though the tcp or udp mode would both use the same function name, but it would judge as error if you set the wrong protocol. This plugin provide `ImageSocket.TCP` that can set the socket as tcp mode.  
-</p></p>Notice! This function should be the first function that is called, or the backward function would give error message.  
+* `imageSocket.setProtocol(ImageSocket.TCP)`       
+        This function would set the protocol of the socket. Though the tcp or udp mode would both use the same function name, but it would judge as error if you set the wrong protocol. This plugin provide `ImageSocket.TCP` that can set the socket as tcp mode.       
+        Notice! This function should be the first function that is called, or the backward function would give error message.  
 </br> 
 * `imageSocket.getSocket(10)`
 * `imageSocket.connect()`
