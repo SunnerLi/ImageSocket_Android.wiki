@@ -21,7 +21,7 @@ Other function to send image:
             .connect();
 
         imageSocket.getInputStream();
-        imageSocket.send(getImage());            // You should define getImage() function by yourself
+        imageSocket.send(getImage());    // You should define getImage() function by yourself
 
         imageSocket.close();
     } catch (IOException e) {
