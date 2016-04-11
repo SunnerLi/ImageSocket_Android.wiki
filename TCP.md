@@ -64,7 +64,7 @@ As the usual TCP socket process, you should get the outputStream to transfer the
      
 * `imageSocket.send(getImage())`      
 </br>    
-This function would send the image, and the usage is the same as the usual socket. The input of this function is bitmap object only. To simplify the implementation, this project didn't support OpenCV Mat image now. You should implement `getImage()` function by yourself that this project didn't provide the function to create the bitmap object.    
+This function would send the image, and the usage is the same as the usual socket. The input of this function is **bitmap object** only. To simplify the implementation, this project didn't support OpenCV Mat image now. You should implement `getImage()` function by yourself that this project didn't provide the function to create the bitmap object.    
 </br>   
 </br>   
 </br>   
