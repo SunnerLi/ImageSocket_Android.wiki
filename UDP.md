@@ -32,3 +32,19 @@ Other function to send image:
 ```
 Method
 ------------------------------
+The following explain the usage of these function:
+* `imageSocket.setProtocol(ImageSocket.UDP)`       
+</br>   
+This function would set the protocol of the socket. Though the tcp or udp mode would both use the same function name, but it would judge as error if you set the wrong protocol. This plugin provide **ImageSocket.UDP** that can set the socket as udp mode.       
+Notice! This function should be the first function that is called, or the backward function would give error message.  
+</br>   
+</br>   
+</br>   
+     
+* `imageSocket.getSocket(true)`       
+</br>   
+If the udp socket got interruption, it might not release the port number. After you create the udp socket object by constructor, the port number that you had assigned might be occupied. This function would get the other available port number automatically. The input of this function is the boolean object if help you get another one. If you set as false, the function would give exception directly if the port is unavailable.  
+</br>   
+</br>   
+</br>   
+     
