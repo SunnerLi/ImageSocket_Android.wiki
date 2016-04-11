@@ -1,5 +1,6 @@
 # ImageSocket_Android
 [![Packagist](https://img.shields.io/packagist/l/doctrine/orm.svg?maxAge=2592000)]()</br>
+[![Packagist](https://img.shields.io/badge/Develope-0.0.1-brightgreen.svg)]()</br>   
 The Android plugin that can used to send the image rapidly.
 
 Abstract
@@ -9,7 +10,7 @@ But It's not easy to transfer the image with a few code. On the Android platform
 TCP & UDP two WiFi method to pass information. This project build a basic API that the developer
 can transfer the image in a easy way!
 
-Usage
+Example
 ---------------------
 TCP:
 ```java
@@ -30,3 +31,30 @@ UDP:
       .send(getImage());       
       .close(); 
 ```
+
+Get Start
+---------------------
+
+Add Gradle dependency:
+
+```gradle
+dependencies {
+    compile 'com.android.support:appcompat-v7:23.2.1'
+    compile 'com.sunner.imagesocket:imagesocket:0.0.1'
+}
+```
+Add maven repository:
+```gradle
+repositories {
+    jcenter()
+    maven{
+        url 'https://dl.bintray.com/a6214123/maven'
+    }
+}
+```
+Notice: This plugin just support appcompat-v7:23.2.1+ edition.  
+
+Usage Detail
+---------------------
+Check the Wiki to get the more detail.
+- [Wiki](https://github.com/SunnerLi/ImageSocket_Android/wiki/Home)
