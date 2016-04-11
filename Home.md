@@ -2,7 +2,7 @@ Android ImageSocket Plugin
 =====================
 [![Packagist](https://img.shields.io/packagist/l/doctrine/orm.svg?maxAge=2592000)]()</br>   
 The Android plugin that can used to send the image rapidly.
-![]()
+
 Abstract
 ---------------------
 This project provide a new class `ImageSocket`. As the usual, you can easily transfer the string.
