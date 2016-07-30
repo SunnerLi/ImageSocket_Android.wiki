@@ -3,21 +3,24 @@
 [![Packagist](https://img.shields.io/badge/Develope-1.0.0-brightgreen.svg)]()</br>   
     
 The Android / Python plugin that can used to send the image rapidly.
-    </br>    
-    </br>     
+    
+       
+    
 <p align="center">
   <img src="https://github.com/SunnerLi/ImageSocket/blob/master/Image/logo.jpeg"/>
 </p> 
-    </br>    
-    </br>     
+    
+       
+    
 Abstract
 ---------------------
 This project provide a new class `ImageSocket`. As the usual, you can easily transfer the string.
 But It's not easy to transfer the image with a few code. On the Android platform, Google provide 
 TCP & UDP two WiFi method to pass information. This project build a basic API that the developer
 can transfer the image in a easy way!
-    </br>    
-    </br>     
+    
+       
+    
 Example
 ---------------------
 TCP:
@@ -45,8 +48,9 @@ Bluetooth:
   imageSocket.connect();
   imageSocket.send(getImage());
 ```    
-    </br>    
-    </br>     
+    
+       
+    
 Get Start
 ---------------------
 
@@ -68,8 +72,9 @@ repositories {
 }
 ```
 Notice: This plugin just support appcompat-v7:23.2.1+ edition.  
-    </br>    
-    </br>     
+    
+       
+    
 Usage Detail
 ---------------------
 Check the Wiki to get the more detail.
@@ -80,8 +85,9 @@ Developed By
 ---------------------
 
 * SunnerLi - <a6214123@gmail.com>
-    </br>    
-    </br>     
+    
+       
+    
 License
 ---------------------
     The MIT License (MIT)
